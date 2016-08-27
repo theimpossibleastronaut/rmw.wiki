@@ -18,14 +18,12 @@ I don't use the SourceForge bug tracker anymore, and haven't for years.
 
 ## Help, Support, Discussion ##
 
-[Forum](https://sourceforge.net/p/rmw/discussion/)
+* SourceForge [Forum](https://sourceforge.net/p/rmw/discussion/)
 * The [GitHub rmw issues section](https://github.com/andy5995/rmw/issues) can also be used for discussion.
-
-IRC: Quakenet IRC network - #rmw
-*http://webchat.quakenet.org/?channels=rmw
-
-Mailing list (new releases):
-* https://lists.sourceforge.net/lists/listinfo/rmw-announce
+* IRC: Quakenet - #rmw
+    * http://webchat.quakenet.org/?channels=rmw
+* Mailing list (used only to announce new releases, not for discussion):
+    * https://lists.sourceforge.net/lists/listinfo/rmw-announce
 
 
 
