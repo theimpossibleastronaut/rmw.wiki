@@ -7,7 +7,7 @@ files that were trashed x number of days ago.
 
 * [README](https://github.com/andy5995/rmw/blob/master/README) contains the basics of using rmw for the first time
 * [Downloads/Releases](https://github.com/andy5995/rmw/releases)
-* [Code](https://github.com/andy5995/rmw) The current development code. I try to commit and push changes frequently, so anyone interested in contributing has access to the most up-to-date changes.
+* [Code](https://github.com/andy5995/rmw) The current development code. I try to commit and push changes frequently, so anyone interested in [contributing](https://github.com/andy5995/rmw/wiki/Contributing) has access to the most up-to-date changes.
 * HOWTO: [[test rmw|testing]]
 
 * [Slackbuild script](https://slackbuilds.org/repository/14.2/system/rmw/) to create a Slackware package or to download and install with [sbopkg](https://sbopkg.org/).
