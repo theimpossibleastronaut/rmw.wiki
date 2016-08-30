@@ -6,9 +6,9 @@ Patches can be in the form of [diff files](http://stephenjungels.com/jungels.net
 My goal is to use [GNU Coding Standards](https://www.gnu.org/prep/standards/html_node/index.html) (See ticket [#11](https://github.com/andy5995/rmw/issues/10))
 
 ## Credits ##
-Historically, I've credited people in the [ChangeLog](https://github.com/andy5995/rmw/blob/master/ChangeLog), or in the source code itself.
+Depending on the level and frequency of your contribution, you'd either be added as a [member of the project](https://github.com/andy5995/rmw/graphs/contributors) on GitHub, added to the [AUTHORS file](https://github.com/andy5995/rmw/blob/master/AUTHORS), or mentioned in the [THANKS file](https://github.com/andy5995/rmw/blob/master/THANKS).
 
-If you'd like to be listed in the [AUTHORS](https://github.com/andy5995/rmw/blob/master/AUTHORS) file, please let me know.
+If you wish to remain anonymous, however, that can be arranged.
 
 A link to your GitHub profile will automatically appear on any discussion threads, etc (in effect, people can see what you've contributed and how much).
 
