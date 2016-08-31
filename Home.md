@@ -6,6 +6,7 @@ list files to be selected for restore, and purge (permanently delete)
 files that were trashed x number of days ago.
 
 * [README](https://github.com/andy5995/rmw/blob/master/README) contains the basics of using rmw for the first time
+* [Screenshots](https://github.com/andy5995/rmw/tree/master/screenshots) (only 1 at the moment)
 * [Downloads/Releases](https://github.com/andy5995/rmw/releases)
 * [Code](https://github.com/andy5995/rmw) The current development code. I try to commit and push changes frequently, so anyone interested in [contributing](https://github.com/andy5995/rmw/wiki/Contributing) has access to the most up-to-date changes.
 * HOWTO: [[test rmw|testing]]
