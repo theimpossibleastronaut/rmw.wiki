@@ -13,7 +13,8 @@ WASTE=$HOME/testing/.local/share/Trash.test
 
 Comment out any other WASTE folders.
 
-rmw won't create the dirs unless the parents exist (feature coming soon), so create the directory manually:
+The current development version will create directories and their parents; however, if you're using the last release,
+make the directory manually:
 `~: mkdir $HOME/testing/.local/share/Trash.test`
 
 Copy all the files from your regular Trash into the test folder:
