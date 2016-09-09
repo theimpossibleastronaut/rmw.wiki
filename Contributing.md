@@ -19,5 +19,31 @@ If you're only interested in helping with documentation, then knowledge of C isn
 
 If you are a more experienced programmer than I, then I'll likely be listening very intently to your suggestions and feedback. ;)
 
+## Pull Requests ##
+Using git isn't a requirement (I review and accept patches made with diff), but these are the instructions if you are going to contribute through GitHub and pull requests.
+
+1. Fork the rmw repo
+2. Clone it to your computer
+3. When you're ready to work on an issue, be sure you're on the **develop** branch. From there, create a separate branch (e.g. issue_32)
+4. Make your changes. If you're unsure of some details while you're making edits, you can discuss them with me on IRC or the [RMW SourceForge Forum](https://sourceforge.net/p/rmw/discussion/).
+5. Commit your changes
+6. Push the working branch (e.g. issue_32) to your remote fork.
+7. Make the pull request (on the [upstream **develop** branch](https://github.com/andy5995/rmw/tree/develop))
+  * Do not merge it with the develop or master branch on your fork. That would result in multiple, or unrelated
+patches being included in a single PR.
+8. If any further changes need to be made, I will discuss them with you.
+
+## Syncing ##
+Periodically, you'll need the sync your repo with mine (the upstream). GitHub has instructions for doing this
+
+1. [Configuring a remote for a fork](https://help.github.com/articles/configuring-a-remote-for-a-fork/)
+  * For step 3 on that page, use https://github.com/andy5995/rmw.git for the URL.
+2. [Syncing a Fork](https://help.github.com/articles/syncing-a-fork/)
+  * On that page, it shows how to merge the **master** branch (steps 4 & 5). You would also need to need to follow those steps to merge the **develop** branch.
+
+
+
+
+
 ## Contact ##
 Up-to-date contact information can be found on the [Home Page](https://github.com/andy5995/rmw/wiki)
