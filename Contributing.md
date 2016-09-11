@@ -3,7 +3,7 @@ I'm willing to answer questions or offer tips on how to get started on any of th
 Patches can be in the form of [diff files](http://stephenjungels.com/jungels.net/articles/diff-patch-ten-minutes.html) or [pull requests](https://help.github.com/articles/about-pull-requests/). I'll review them and discuss any desired changes.
 
 ## Coding Standards ##
-My goal is to use [GNU Coding Standards](https://www.gnu.org/prep/standards/html_node/index.html) (See ticket [#11](https://github.com/andy5995/rmw/issues/10))
+My goal is to use [GNU Coding Standards](https://www.gnu.org/prep/standards/html_node/Formatting.html#Formatting) (See ticket [#11](https://github.com/andy5995/rmw/issues/10))
 
 ## Credits ##
 Depending on the level and frequency of your contribution, you'd either be added as a [member of the project](https://github.com/andy5995/rmw/graphs/contributors) on GitHub, added to the [AUTHORS file](https://github.com/andy5995/rmw/blob/master/AUTHORS), or mentioned in the [THANKS file](https://github.com/andy5995/rmw/blob/master/THANKS).
