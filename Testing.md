@@ -31,7 +31,7 @@ Create some unnecessary files.
 will create 26 empty files, a-z.
 
 `touch {1..10}`
-will create 10 empty file, 1-10
+will create 10 empty files, 1-10
 
 You can now use 'rmw' on these files, or copy real files and directories into ~/testing to try it out.
 
