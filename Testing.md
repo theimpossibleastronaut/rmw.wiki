@@ -7,6 +7,8 @@ Then build it.
 
 Run the rebuilt binary to create that folder.
 Then copy '/etc/rmwrc' into it, and rename the newly-placed 'rmwrc' to 'config'.
+* If you didn't use 'make install', then instead of copying /etc/rmwrc, use the copy from
+the rmw source directory (./etc/rmwrc)
 
 Add a WASTE folder to the top of 'config', such as
 WASTE=$HOME/testing/.local/share/Trash.test
