@@ -6,9 +6,7 @@ In rmw.h, change DATA_DIR
 Then build it.
 
 Run the rebuilt binary to create that folder.
-Then copy '/etc/rmwrc' into it, and rename the newly-placed 'rmwrc' to 'config'.
-* If you didn't use 'make install', then instead of copying /etc/rmwrc, use the copy from
-the rmw source directory (./etc/rmwrc)
+Then copy '/etc/rmwrc' (if it's not there, try /usr/local/etc/ or the rmw source directory (./etc)) into it, and rename the newly-placed 'rmwrc' to 'config'.
 
 Add a WASTE folder to the top of 'config', such as
 WASTE=$HOME/testing/.local/share/Trash.test
