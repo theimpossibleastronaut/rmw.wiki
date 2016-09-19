@@ -1,7 +1,13 @@
+Thank you for thinking about becoming a contributor!
+
 ## First Steps ##
 1. Download rmw and build it
 2. Try it out
-3. Read through the [open issues](https://github.com/andy5995/rmw/issues) and see if anything interests you. If you see something you think you can do, but you're not sure, ask me about specifics.
+3. If you're not a programmer, bug reports, general feedback about using rmw, or suggestions about the interface are helpful.
+4. If it seems like a project in which you'd like to participate, subscribe to the issues by using the _Watch_ button in the upper right corner of https://github.com/andy5995/rmw
+5. Read through the [open issues](https://github.com/andy5995/rmw/issues) and see if anything interests you. If you see something you think you can do, but you're not sure, ask me about specifics.
+6. Periodically you may find nothing to work on, but once subscribed by email to new issues, you can see when new opportunities arise.
+
 
 I'm willing to answer questions or offer tips on how to get started on any of the [issues listed](https://github.com/andy5995/rmw/issues). If you get stuck on a patch, I'll be available to discuss on how to move forward.
 
