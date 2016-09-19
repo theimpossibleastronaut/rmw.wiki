@@ -1,3 +1,8 @@
+## First Steps ##
+1. Download rmw and build it
+2. Try it out
+3. Read through the [open issues](https://github.com/andy5995/rmw/issues) and see if anything interests you. If you see something you think you can do, but you're not sure, ask me about specifics.
+
 I'm willing to answer questions or offer tips on how to get started on any of the [issues listed](https://github.com/andy5995/rmw/issues). If you get stuck on a patch, I'll be available to discuss on how to move forward.
 
 Patches can be in the form of [diff files](http://stephenjungels.com/jungels.net/articles/diff-patch-ten-minutes.html) or [pull requests](https://help.github.com/articles/about-pull-requests/). I'll review them and discuss any desired changes.
@@ -6,9 +11,7 @@ Patches can be in the form of [diff files](http://stephenjungels.com/jungels.net
 My goal is to use [GNU Coding Standards](https://www.gnu.org/prep/standards/html_node/Formatting.html#Formatting) (See ticket [#11](https://github.com/andy5995/rmw/issues/10))
 
 ## Credits ##
-Depending on the level and frequency of your contribution, you'd either be added as a [member of the project](https://github.com/andy5995/rmw/graphs/contributors) on GitHub, added to the [AUTHORS file](https://github.com/andy5995/rmw/blob/master/AUTHORS), or mentioned in the [THANKS file](https://github.com/andy5995/rmw/blob/master/THANKS).
-
-If you wish to remain anonymous, however, that can be arranged.
+Depending on the level and frequency of your contribution, you'd either be added as a [member of the project](https://github.com/andy5995/rmw/graphs/contributors) on GitHub, added to the [AUTHORS file](https://github.com/andy5995/rmw/blob/master/AUTHORS), or mentioned in the [THANKS file](https://github.com/andy5995/rmw/blob/master/THANKS). If you submitted your patch in the form of a pull request, you'll likely be automatically added to the [contributors page](https://github.com/andy5995/rmw/graphs/contributors). Reading [this](https://help.github.com/articles/i-don-t-see-myself-in-the-repository-contributors-graph/) is a good way to make sure GitHub counts your contributions.
 
 A link to your GitHub profile will automatically appear on any discussion threads, etc (in effect, people can see what you've contributed and how much).
 
@@ -24,7 +27,7 @@ Using git isn't a requirement (I review and accept patches made with diff), but 
 
 1. Fork the rmw repo
 2. Clone it to your computer
-3. When you're ready to work on an issue, be sure you're on the **develop** branch. From there, create a separate branch (e.g. issue_32)
+3. When you're ready to work on an issue, be sure you're on the **develop** branch. From there, [create a separate branch](https://github.com/Kunena/Kunena-Forum/wiki/Create-a-new-branch-with-git-and-manage-branches) (e.g. issue_32)
 4. Make your changes. If you're unsure of some details while you're making edits, you can discuss them with me on IRC or the [RMW SourceForge Forum](https://sourceforge.net/p/rmw/discussion/).
 5. Commit your changes
 6. Push the working branch (e.g. issue_32) to your remote fork.
