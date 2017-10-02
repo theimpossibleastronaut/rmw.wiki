@@ -2,7 +2,7 @@ Thank you for thinking about becoming a contributor!
 
 ## First Steps ##
 1. You may join the [rmw development chat on Gitter](https://gitter.im/rmw-dev/Lobby)
-1. Download rmw and build it
+1. Download rmw and build it (don't worry about this if you are working on a patch where testing the binary is not necessary)
 2. Try it out
 3. If you're not a programmer, bug reports, general feedback about using rmw, or suggestions about the interface are helpful.
 4. If it seems like a project in which you'd like to participate, subscribe to the issues by using the _Watch_ button in the upper right corner of https://github.com/andy5995/rmw
