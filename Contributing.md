@@ -1,7 +1,7 @@
 Thank you for thinking about becoming a contributor!
 
 ## First Steps ##
-1. You may join the [rmw support and development chat on Gitter](https://gitter.im/rmw-dev/Lobby)
+1. You may join the [rmw support and development chat in the [Slack workspace](https://join.slack.com/t/removetowaste/shared_invite/enQtMjU3NTA0NTI2OTgzLTkzMzQxNDhjYzlkM2UxMTA2MzJjNWYyZjAyYzkyNWNmZjJmYWZmYjUyODk2NzNkNzBhMzFjOGZkMTg2MzAxMTM)
 3. If you're not a programmer but are interested in helping, please feel free to submit bug reports, general feedback, or suggestions about the interface.
 1. Download rmw and build it (don't worry about this if you are working on a patch where testing the binary is not necessary)
 2. Try it out
@@ -35,7 +35,7 @@ Using git isn't a requirement (I review and accept patches made with diff), but 
 1. Fork the rmw repo
 2. Clone it to your computer
 3. When you're ready to work on an issue, be sure you're on the **master** branch. From there, [create a separate branch](https://github.com/Kunena/Kunena-Forum/wiki/Create-a-new-branch-with-git-and-manage-branches) (e.g. issue_32)
-4. Make your changes. If you're unsure of some details while you're making edits, you can discuss them with me on [Gitter](https://gitter.im/rmw-dev/Lobby) or the [RMW SourceForge Forum](https://sourceforge.net/p/rmw/discussion/).
+4. Make your changes. If you're unsure of some details while you're making edits, you can discuss them with me in the [chat room (Slack workspace)](https://join.slack.com/t/removetowaste/shared_invite/enQtMjU3NTA0NTI2OTgzLTkzMzQxNDhjYzlkM2UxMTA2MzJjNWYyZjAyYzkyNWNmZjJmYWZmYjUyODk2NzNkNzBhMzFjOGZkMTg2MzAxMTM) or the [RMW SourceForge Forum](https://sourceforge.net/p/rmw/discussion/).
 5. Commit your changes
 6. Push the working branch (e.g. issue_32) to your remote fork.
 7. Make the pull request (on the [upstream **master** branch](https://github.com/andy5995/rmw/tree/master))
