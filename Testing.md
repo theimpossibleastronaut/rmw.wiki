@@ -17,7 +17,7 @@ The current development version will create directories and their parents; howev
 make the directory manually:
 `~: mkdir $HOME/testing/.local/share/Trash.test`
 
-**Copy all the files from your regular Trash into the test folder:*
+**Copy all the files from your regular Trash into the test folder:**
 ```
 cd $HOME/testing/.local/share/Trash.test
 cp -a $HOME/.local/share/Trash/* .
