@@ -13,7 +13,7 @@ I'm willing to answer questions or offer tips on how to get started on any of th
 My goal is to use [GNU Coding Standards](https://www.gnu.org/prep/standards/html_node/Formatting.html#Formatting) (See ticket [#11](https://github.com/andy5995/rmw/issues/10))
 
 ## Credits ##
-If you submit a patch, please add yourself (along with your personal link) to [AUTHORS](https://github.com/andy5995/rmw/blob/master/AUTHORS)
+If you submit a patch, please add yourself (along with your personal link) to [AUTHORS.md](https://github.com/andy5995/rmw/blob/master/AUTHORS.md)
 
 ## Pull Requests ##
 1. Fork the rmw repo
