@@ -9,7 +9,7 @@ I have never done this before. I have been reading about the process on https://
 If you are interested in being a part of the `rmw` translating team, please do the following:
 
 * join the [chat room](https://join.slack.com/t/removetowaste/shared_invite/enQtMjU3NTA0NTI2OTgzLTkzMzQxNDhjYzlkM2UxMTA2MzJjNWYyZjAyYzkyNWNmZjJmYWZmYjUyODk2NzNkNzBhMzFjOGZkMTg2MzAxMTM)
-* Look at the tickets included with [project 1](https://github.com/andy5995/rmw/projects/1)
+* Find the tickets included with [project 1](https://github.com/andy5995/rmw/projects/1). If you are interested in adding a translation in your native language, please open a new ticket called "<language> Add Internationalization support" and let me know that you would like to be notified when a PO file is ready for translating.
 
 To prepare strings for translating, I'll be working on a separate branch: https://github.com/andy5995/rmw/tree/translation_prep
 
