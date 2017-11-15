@@ -8,6 +8,7 @@ append a unique string to the filenames so they won't get overwritten
 (duplication protection).
 
 * [README](https://github.com/andy5995/rmw/blob/master/README) contains the basics of using rmw for the first time
+* [Translating](https://github.com/andy5995/rmw/wiki/Translating)
 * [Screenshots](https://github.com/andy5995/rmw/tree/screenshots)
 * [Downloads/Releases](https://github.com/andy5995/rmw/releases)
 * [Code](https://github.com/andy5995/rmw) The current development code. I try to commit and push changes frequently, so anyone interested in [contributing](https://github.com/andy5995/rmw/wiki/Contributing) has access to the most up-to-date changes.
