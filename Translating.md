@@ -1,3 +1,7 @@
+### 2017-11-21
+
+### Yesterday I learned about the [Translation Project](https://translationproject.org/html/welcome.html). I plan to complete a POT file and submit it for translation.
+
 ### 2017-11-18
 
 I added [the required code](https://www.gnu.org/software/gettext/manual/html_node/Adjusting-Files.html#Adjusting-Files) to build `rmw` and test a po file that [Martijn de Boer](https://github.com/sexybiggetje) generously created (nl_NL). It worked!
