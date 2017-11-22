@@ -1,6 +1,6 @@
 ### 2017-11-21
 
-### Yesterday I learned about the [Translation Project](https://translationproject.org/html/welcome.html). I plan to complete a POT file and submit it for translation.
+Yesterday I learned about the [Translation Project](https://translationproject.org/html/welcome.html). I plan to complete a POT file and submit it for translation.
 
 ### 2017-11-18
 
