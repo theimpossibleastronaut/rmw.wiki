@@ -22,6 +22,7 @@ I don't use the SourceForge bug tracker anymore, and haven't for years.
 
 ## Help, Support, Discussion ##
 
+* Bug reports: andy400-dev [at] yahoo.com
 * SourceForge [Forum](https://sourceforge.net/p/rmw/discussion/)
 * The [GitHub rmw issues section](https://github.com/andy5995/rmw/issues) can also be used for discussion.
 * [chat (Slack workspace)](https://join.slack.com/t/removetowaste/shared_invite/enQtMjU3NTA0NTI2OTgzLTkzMzQxNDhjYzlkM2UxMTA2MzJjNWYyZjAyYzkyNWNmZjJmYWZmYjUyODk2NzNkNzBhMzFjOGZkMTg2MzAxMTM)
