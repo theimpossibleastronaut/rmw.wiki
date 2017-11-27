@@ -4,7 +4,7 @@ I've decided not to go through the Translation Project for translations.
 
 If you have experience translating files in a po format, then you will be able to skip most of the instructions.
 
-A sample po file (from GNU coreutils `cp` command)
+A sample po file (from the GNU coreutils `cp` command)
 ```
 msgid "write error"
 msgstr "Schreibfehler"
