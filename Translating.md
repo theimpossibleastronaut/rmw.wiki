@@ -1,3 +1,41 @@
+### 2017-11-27
+
+I've decided not to go through the Translation Project for translations.
+
+If you have experience translating files in a po format, then you will be able to skip most of the instructions.
+
+A sample po file (from GNU coreutils `cp` command)
+```
+msgid "write error"
+msgstr "Schreibfehler"
+
+#: lib/copy-acl.c:54 src/copy.c:1387 src/copy.c:2863
+#, c-format
+msgid "preserving permissions for %s"
+msgstr "Erhalten der Zugriffsrechte für %s"
+
+#: lib/error.c:191
+msgid "Unknown system error"
+msgstr "Unbekannter Systemfehler"
+
+#: lib/file-type.c:40
+msgid "regular empty file"
+msgstr "reguläre leere Datei"
+
+#: lib/file-type.c:40
+msgid "regular file"
+msgstr "reguläre Datei"
+```
+
+* You will need the `gettext` package from your OS distribution.
+* [Fork the repo](https://github.com/andy5995/rmw/wiki/Translating/_edit#fork-destination-box)
+* After you clone your fork, go into the rmw source po/ directory
+* run `msginit -i rmw.pot -o ??.po -l ??` (Where ?? is your
+ [iso-631-1 language code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes))
+* At this point, you may open your new .po file and begin adding translations
+* When done, make a [pull request](https://github.com/andy5995/rmw/wiki/Contributing#pull-requests)
+* Thank you!
+
 ### 2017-11-21
 
 Yesterday I learned about the [Translation Project](https://translationproject.org/html/welcome.html). I plan to complete a POT file and submit it for translation.
