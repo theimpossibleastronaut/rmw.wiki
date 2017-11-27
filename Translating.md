@@ -28,7 +28,7 @@ msgstr "reguläre Datei"
 ```
 
 * You will need the `gettext` package from your OS distribution.
-* [Fork the repo](https://github.com/andy5995/rmw/wiki/Translating/_edit#fork-destination-box)
+* [Fork the repo](https://github.com/andy5995/rmw#fork-destination-box)
 * After you clone your fork, go into the rmw source po/ directory
 * run `msginit -i rmw.pot -o ??.po -l ??` (Where ?? is your
  [iso-631-1 language code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes))
