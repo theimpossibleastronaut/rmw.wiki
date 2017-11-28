@@ -9,17 +9,13 @@ append a unique string to the filenames so they won't get overwritten
 
 * [Contributing](https://github.com/andy5995/rmw/wiki/Contributing) gives instructions on [how to make a pull request and sync your repo](https://github.com/andy5995/rmw/wiki/Contributing#pull-requests), and offers some tips on testing methods.
 * [README](https://github.com/andy5995/rmw/blob/master/README) contains the basics of using rmw for the first time
-* [Translating](https://github.com/andy5995/rmw/wiki/Translating)
+* How to get started [translating](https://github.com/andy5995/rmw/wiki/Translating) rmw
 * [Screenshots](https://github.com/andy5995/rmw/tree/screenshots)
 * [Downloads/Releases](https://github.com/andy5995/rmw/releases)
-* [Code](https://github.com/andy5995/rmw) The current development code. I try to commit and push changes frequently, so anyone interested in [contributing](https://github.com/andy5995/rmw/wiki/Contributing) has access to the most up-to-date changes.
+* [Code](https://github.com/andy5995/rmw) - The current development code. I try to commit and push changes frequently, so anyone interested in [contributing](https://github.com/andy5995/rmw/wiki/Contributing) has access to the most up-to-date changes.
 * HOWTO: [[test rmw|testing]]
 
 * [Slackbuild script](https://slackbuilds.org/repository/14.2/system/rmw/) to create a Slackware package or to download and install with [sbopkg](https://sbopkg.org/).
-
-[RMW on SourceForget](http://rmw.sf.net/)
-
-I don't use the SourceForge bug tracker anymore, and haven't for years.
 
 ## Help, Support, Discussion ##
 
