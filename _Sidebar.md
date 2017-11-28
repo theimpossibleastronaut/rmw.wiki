@@ -5,8 +5,8 @@ Master Branch:
 
 **Links**
 
+* [WSL-Programs](https://github.com/ethanhs/WSL-Programs)<br />
+A community powered list of programs that work (and those that don't) on the Windows subsystem for Linux 
 * [Up For Grabs](http://up-for-grabs.net/)
-* [GNU Core Utilities](https://www.gnu.org/software/coreutils/coreutils.html)
-* [CygWin](https://cygwin.com/)
-* [trash-cli](https://github.com/andreafrancia/trash-cli)
-* [notifico](https://github.com/notifico/notifico)
+
+
