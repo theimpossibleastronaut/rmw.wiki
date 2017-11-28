@@ -1,4 +1,37 @@
-This is one way to test rmw without it operating on your regular Trash folder:
+# Method 1
+By default (specified in the config file) rmw will not perform operations on your regular Trash folder; the configuration option for that is
+
+$HOME/.trash.rmw
+
+rmw will create that folder the first time it is run.
+
+Your personal configuration file will be ~/.config/rmw/config. To create that file, copy etc/rmwrc 
+to ~/.config/rmw/ and rename it to `config'.
+
+One method of testing is to change the HOME environmental variable at run time. At the command line, use:
+
+    HOME=$PWD rmw (use `./rmw` if the program is not yet in your PATH)
+
+rmw would detect your home directory as your present working directory, and would create the necessary directories.
+
+    touch tempfile
+
+    HOME=$PWD rmw tempfile
+
+tempfile would be moved to $PWD/.trash.rmw/files, and a `.trashinfo` file will be created in $PWD/.trash.rmw/info. The format of the .trashinfo file is the same that your Desktop trash uses:
+
+    [Trash Info]
+    Path=/home/andy/src/rmw/tempfile
+    DeletionDate=2017-11-17T13:44:04a
+
+Now try
+
+    HOME=$PWD rmw -u
+
+You'll see that tempfile has been restored to its original location.
+
+## Method 2
+The following method is a little more complex
 
 In rmw.h, change DATA_DIR
 `#define DATA_DIR "/testing/.config/testrmw"`
