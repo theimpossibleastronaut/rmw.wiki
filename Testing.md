@@ -10,7 +10,8 @@ to ~/.config/rmw/ and rename it to `config'.
 
 One method of testing is to change the HOME environmental variable at run time. At the command line, use:
 
-    HOME=$PWD rmw (use `./rmw` if the program is not yet in your PATH)
+    HOME=$PWD rmw
+    (use `./rmw` if the program is not yet in your PATH)
 
 rmw would detect your home directory as your present working directory, and would create the necessary directories. Now create a blank file:
 
