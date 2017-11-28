@@ -1,4 +1,4 @@
-# Method 1
+## Method 1
 By default (specified in the config file) rmw will not perform operations on your regular Trash folder; the configuration option for that is
 
 $HOME/.trash.rmw
