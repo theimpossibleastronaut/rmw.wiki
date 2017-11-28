@@ -19,10 +19,10 @@ append a unique string to the filenames so they won't get overwritten
 
 ## Help, Support, Discussion ##
 
+* Our [chat (Slack workspace)](https://join.slack.com/t/removetowaste/shared_invite/enQtMjU3NTA0NTI2OTgzLTkzMzQxNDhjYzlkM2UxMTA2MzJjNWYyZjAyYzkyNWNmZjJmYWZmYjUyODk2NzNkNzBhMzFjOGZkMTg2MzAxMTM) is the primary method used for communication. Anyone who is interested in this project is welcome to join, regardless of whether or not they make contributions
 * Bug reports: andy400-dev [at] yahoo.com
 * SourceForge [Forum](https://sourceforge.net/p/rmw/discussion/)
 * The [GitHub rmw issues section](https://github.com/andy5995/rmw/issues) can also be used for discussion.
-* [chat (Slack workspace)](https://join.slack.com/t/removetowaste/shared_invite/enQtMjU3NTA0NTI2OTgzLTkzMzQxNDhjYzlkM2UxMTA2MzJjNWYyZjAyYzkyNWNmZjJmYWZmYjUyODk2NzNkNzBhMzFjOGZkMTg2MzAxMTM)
 * Mailing list (used only to announce new releases, not for discussion):
     * https://lists.sourceforge.net/lists/listinfo/rmw-announce
 
