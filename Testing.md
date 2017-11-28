@@ -12,9 +12,11 @@ One method of testing is to change the HOME environmental variable at run time. 
 
     HOME=$PWD rmw (use `./rmw` if the program is not yet in your PATH)
 
-rmw would detect your home directory as your present working directory, and would create the necessary directories.
+rmw would detect your home directory as your present working directory, and would create the necessary directories. Now create a blank file:
 
     touch tempfile
+
+And then remove it to your temporary rmw trash folder:
 
     HOME=$PWD rmw tempfile
 
