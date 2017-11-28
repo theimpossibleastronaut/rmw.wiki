@@ -7,7 +7,7 @@ Thank you for thinking about becoming a contributor!
 4. Try it out
 5. Read through the [open issues](https://github.com/andy5995/rmw/issues) and see if anything interests you. If you see something you think you can do, but you're not sure, ask me about specifics.
 
-I'm willing to answer questions or offer tips on how to get started on any of the [issues listed](https://github.com/andy5995/rmw/issues). If you get stuck on a patch, I'll be available to discuss on how to move forward.
+I'm willing to [answer questions or offer tips](https://join.slack.com/t/removetowaste/shared_invite/enQtMjU3NTA0NTI2OTgzLTkzMzQxNDhjYzlkM2UxMTA2MzJjNWYyZjAyYzkyNWNmZjJmYWZmYjUyODk2NzNkNzBhMzFjOGZkMTg2MzAxMTM) on how to get started on any of the [issues listed](https://github.com/andy5995/rmw/issues). If you get stuck on a patch, I'll be available to discuss on how to move forward.
 
 ## Coding Standards ##
 My goal is to use [GNU Coding Standards](https://www.gnu.org/prep/standards/html_node/Formatting.html#Formatting) (See ticket [#11](https://github.com/andy5995/rmw/issues/10))
