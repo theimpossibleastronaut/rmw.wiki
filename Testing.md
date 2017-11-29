@@ -71,5 +71,12 @@ will create 10 empty files, 1-10
 
 You can now use 'rmw' on these files, or copy real files and directories into ~/testing to try it out.
 
-To test the purge feature:
-in 'config', set 'purge_after' to 1, and files will start getting purged from Trash.test withing 24 hours after you've rmw'ing them. (A quicker - more advanced method - is to edit the DeletetionDate in a .trashinfo file in the Trash.test/info folder.)
+## Testing the purge feature
+ 
+Setting the RMWTRASH environmental variable at run-time to "fake-year" will write the year 1999 to the DeletionDate string in the .trashinfo file.
+
+    RMWTRASH=fake-year rmw some.txt temp.asc files.doc
+
+Then run rmw with the purge option
+
+    rmw -fg
