@@ -36,6 +36,9 @@ msgstr "reguläre Datei"
 * When done, make a [pull request](https://github.com/andy5995/rmw/wiki/Contributing#pull-requests)
 * Thank you!
 
+For translation updates and discussion, please join the translation team mailing list:<br />
+https://sourceforge.net/projects/rmw/lists/rmw-translation_team
+
 ### 2017-11-21
 
 Yesterday I learned about the [Translation Project](https://translationproject.org/html/welcome.html). I plan to complete a POT file and submit it for translation.
