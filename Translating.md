@@ -1,4 +1,11 @@
-If you have experience translating files in a po format, then you will be able to skip most of the instructions.
+## man page
+
+To translate the man page, simply copy man/rmw.1 and place it in a separate directory.
+See [https://github.com/andy5995/rmw/tree/master/man](https://github.com/andy5995/rmw/tree/master/man) for the languages that already exist.
+
+## output messages
+
+If you have experience translating files in a [po format](https://www.gnu.org/software/gettext/manual/html_node/PO-Files.html), then you will be able to skip most of the instructions.
 
 A sample po file (from the GNU coreutils `cp` command)
 ```
