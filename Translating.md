@@ -5,6 +5,8 @@ See [https://github.com/andy5995/rmw/tree/master/man](https://github.com/andy599
 
 ## output messages
 
+The process for translating the output messages is a little different, but not very difficult. There are some [po editing utilities](https://www.gnu.org/software/trans-coord/manual/web-trans/html_node/PO-Editors.html) that can be helpful.
+
 If you have experience translating files in a [po format](https://www.gnu.org/software/gettext/manual/html_node/PO-Files.html), then you will be able to skip most of the instructions.
 
 A sample po file (from the GNU coreutils `cp` command)
