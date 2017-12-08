@@ -1,3 +1,5 @@
+Translators are encouraged to join the [chat room](https://join.slack.com/t/removetowaste/shared_invite/enQtMjU3NTA0NTI2OTgzLTkzMzQxNDhjYzlkM2UxMTA2MzJjNWYyZjAyYzkyNWNmZjJmYWZmYjUyODk2NzNkNzBhMzFjOGZkMTg2MzAxMTM). We will try to help and answer any questions you may have about the translation process.
+
 ## man page
 
 To translate the man page, simply copy man/rmw.1 and place it in a separate directory.
