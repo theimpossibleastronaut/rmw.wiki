@@ -1,11 +1,6 @@
 # Welcome to the rmw wiki! #
 
-rmw is an OS portable cli trash can utility written in C. It can send files to
-your "Desktop" trash, or a completely separate folder. It can also: restore
-files; permanently delete files that were rmw'ed more than xx number of days
-ago; skip files or directories that have a "PROTECT" directive in the
-configuration file; and append a unique string to the filenames so they won't
-be overwritten (duplication protection).
+rmw is a cross-platform command-line "trash can" utility. It can send files to your "Desktop" trash, or a completely separate folder. It can also: restore files; permanently delete files that were rmw'ed more than x number of days ago; skip files or directories that have a "PROTECT" directive in the configuration file; and append a unique string to the filenames so they won't be overwritten (duplication protection).
 
 * [Contributing](https://github.com/andy5995/rmw/wiki/Contributing) gives instructions on [how to make a pull request and sync your repo](https://github.com/andy5995/rmw/wiki/Contributing#pull-requests), and offers some tips on testing methods.
 * [README](https://github.com/andy5995/rmw/blob/master/README) contains the basics of using rmw for the first time
