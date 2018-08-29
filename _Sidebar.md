@@ -1,7 +1,7 @@
 Master Branch:
-[![Build Status](https://travis-ci.org/andy5995/rmw.svg?branch=master)](https://travis-ci.org/andy5995/rmw)
+[![Build Status](https://travis-ci.org/theimpossibleastronaut/rmw.svg?branch=master)](https://travis-ci.org/theimpossibleastronaut/rmw)
 
-[Downloads](https://github.com/andy5995/rmw/releases)
+[Downloads](https://github.com/theimpossibleastronaut/rmw/releases)
 
 **Links**
 
