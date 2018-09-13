@@ -29,7 +29,7 @@ If you submit a patch, please add yourself (along with your personal link) to [A
 8. If any further changes need to be made, I will discuss them with you.
 
 ## Syncing ##
-Periodically, you'll need the sync your repo with mine (the upstream). GitHub has instructions for doing this
+Periodically, you'll need to sync your repo with mine (the upstream). GitHub has instructions for doing this
 
 * [Configuring a remote for a fork](https://help.github.com/articles/configuring-a-remote-for-a-fork/)
   * For step 3 on that page, use https://github.com/andy5995/rmw.git for the URL.
