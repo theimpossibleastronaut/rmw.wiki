@@ -35,6 +35,7 @@ msgstr "reguläre Datei"
 * run `msginit -i rmw.pot -o ll_CC.po -l ll_CC` (Where ll is your language code and CC is your
  [iso-631-1 language code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes))
 * At this point, you may open your new .po file and begin adding translations
+* Add the appropriate line for your language to the [LINGUAS file](https://github.com/theimpossibleastronaut/rmw/blob/master/po/LINGUAS)
 * When done, make a [pull request](https://github.com/andy5995/rmw/wiki/Contributing#pull-requests)
 * Thank you!
 
