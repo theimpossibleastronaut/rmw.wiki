@@ -1,10 +1,5 @@
 Translators are encouraged to join the [chat room](https://join.slack.com/t/removetowaste/shared_invite/enQtMjU3NTA0NTI2OTgzLTkzMzQxNDhjYzlkM2UxMTA2MzJjNWYyZjAyYzkyNWNmZjJmYWZmYjUyODk2NzNkNzBhMzFjOGZkMTg2MzAxMTM). We will try to help and answer any questions you may have about the translation process.
 
-## man page
-
-To translate the man page, simply copy man/rmw.1 and place it in a separate directory.
-See [https://github.com/andy5995/rmw/tree/master/man](https://github.com/andy5995/rmw/tree/master/man) for the languages that already exist.
-
 ## output messages
 
 The process for translating the output messages is a little different, but not very difficult. There are some [po editing utilities](https://www.gnu.org/software/trans-coord/manual/web-trans/html_node/PO-Editors.html) that can be helpful.
@@ -37,7 +32,7 @@ msgstr "reguläre Datei"
 * You will need the `gettext` package from your OS distribution.
 * [Fork the repo](https://github.com/andy5995/rmw#fork-destination-box)
 * After you clone your fork, go into the rmw source po/ directory
-* run `msginit -i rmw.pot -o ??.po -l ??` (Where ?? is your
+* run `msginit -i rmw.pot -o ll_CC.po -l ll_CC` (Where ll is your language code and CC is your
  [iso-631-1 language code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes))
 * At this point, you may open your new .po file and begin adding translations
 * When done, make a [pull request](https://github.com/andy5995/rmw/wiki/Contributing#pull-requests)
