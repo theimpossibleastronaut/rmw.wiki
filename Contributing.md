@@ -17,7 +17,7 @@ My goal is to use [GNU Coding Standards](https://www.gnu.org/prep/standards/html
 If you submit a patch, please add yourself (along with your personal link) to [AUTHORS.md](https://github.com/andy5995/rmw/blob/master/AUTHORS.md)
 
 ## Pull Requests ##
-1. Join the [chat room](https://join.slack.com/t/removetowaste/shared_invite/enQtMjU3NTA0NTI2OTgzLTkzMzQxNDhjYzlkM2UxMTA2MzJjNWYyZjAyYzkyNWNmZjJmYWZmYjUyODk2NzNkNzBhMzFjOGZkMTg2MzAxMTM) so if any problems arise, you can get support.
+1. Join the [chat room](https://matrix.to/#/!XeJxcdkywroPaRKKtr:matrix.org) so if any problems arise, you can get support.
 1. [Fork the rmw repo](https://github.com/andy5995/rmw/fork)
 2. Clone it to your computer
 3. When you're ready to work on an issue, be sure you're on the **master** branch. From there, [create a separate branch](https://github.com/Kunena/Kunena-Forum/wiki/Create-a-new-branch-with-git-and-manage-branches) (e.g. issue_32)
