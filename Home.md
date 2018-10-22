@@ -16,7 +16,6 @@ rmw is a cross-platform command-line "trash can" utility. It can send files to y
 
 * Our [Matrix chat room)](https://matrix.to/#/!XeJxcdkywroPaRKKtr:matrix.org) is the primary method used for communication. Anyone who is interested in this project is welcome to join, regardless of whether or not they make contributions
 * Bug reports: andy400-dev [at] yahoo.com
-* SourceForge [Forum](https://sourceforge.net/p/rmw/discussion/)
 * The [GitHub rmw issues section](https://github.com/andy5995/rmw/issues) can also be used for discussion.
 * Mailing list (used only to announce new releases, not for discussion):
     * https://lists.sourceforge.net/lists/listinfo/rmw-announce
