@@ -1,3 +1,5 @@
+## The easiest way is to use the tests built into 'make'. See [test/README](https://github.com/theimpossibleastronaut/rmw/tree/master/test) for instructions. To learn the "inner-workings" of rmw, continue reading this page.
+
 ## Method 1
 By default (specified in the config file) rmw will not perform operations on your regular Trash folder; the configuration option for that is
 
