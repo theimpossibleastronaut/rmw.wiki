@@ -84,3 +84,7 @@ Setting the RMWTRASH environmental variable at run-time to "fake-year" will writ
 Then run rmw with the purge option
 
     rmw -fg
+
+## Other Environmental Variables
+
+RMW_TESTBUF e.g. `RMW_TESTBUF=20` will make rmw think the maximum allowed string length is 20. As a result, it will test the `bufchk` function to make sure it's working as intended. Most strings in the program will exceed 20 chars so the `bufchk` function should catch the problem.
