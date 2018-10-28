@@ -20,4 +20,4 @@ filenames so they won't be overwritten (duplication protection).
 * The [RSS feed for new releases](https://github.com/theimpossibleastronaut/rmw/releases.atom)
 * Our [Matrix chat room](https://matrix.to/#/!XeJxcdkywroPaRKKtr:matrix.org) is the primary method used for communication. Anyone who is interested in this project is welcome to join, regardless of whether or not they make contributions
 * Bug reports: andy400-dev [at] yahoo.com
-* The [GitHub rmw issues section](https://github.com/andy5995/rmw/issues) can also be used for discussion.
+* The [GitHub rmw issues section](https://github.com/theimpossibleastronaut/rmw/issues) can also be used for discussion.
