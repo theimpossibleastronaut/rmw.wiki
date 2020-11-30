@@ -1,1 +1,0 @@
-This page has moved to  [https://github.com/theimpossibleastronaut/rmw/blob/master/CONTRIBUTING.md](https://github.com/theimpossibleastronaut/rmw/blob/master/CONTRIBUTING.md).
