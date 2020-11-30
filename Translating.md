@@ -1,1 +1,0 @@
-This page has moved to [translating.html](https://remove-to-waste.info/translating.html).
