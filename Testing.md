@@ -1,1 +1,0 @@
-This page has moved to [code-testing](https://remove-to-waste.info/code-testing.html).
